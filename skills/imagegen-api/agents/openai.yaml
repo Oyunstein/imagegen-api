@@ -1,0 +1,3 @@
+interface:
+  display_name: "ImageGen API"
+  short_description: "Generate and edit raster images with GPT Image"
